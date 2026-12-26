@@ -1,0 +1,8 @@
+topic,test_petitions,precision,recall,f1
+"Environment and animal welfare",480,0.94,0.93,0.93
+Education,243,0.95,0.89,0.92
+"London (12 test petitions)",12,1.00,0.83,0.91
+"Culture, sport and media",213,0.91,0.86,0.89
+"Health and social care",429,0.87,0.91,0.89
+"UK government and devolution",148,0.91,0.85,0.88
+"Economy, labour and welfare",248,0.83,0.90,0.87
