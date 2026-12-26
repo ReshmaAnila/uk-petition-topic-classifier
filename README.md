@@ -27,9 +27,9 @@ A text classification project that sorts UK petitions into seven topics, using *
 3. Give smaller topics more weight, because the topics are uneven.
 4. Tune the model with 5-fold cross-validation, then test it on petitions it has not seen.
 
-## What I corrected afterwards
+## Problems in the first version
 
-I reviewed the original notebook and fixed these problems in [`src/train.py`](src/train.py):
+A later review of the notebook found these problems. They are fixed in [`src/train.py`](src/train.py):
 
 | Problem | Fix |
 |---|---|
@@ -38,11 +38,11 @@ I reviewed the original notebook and fixed these problems in [`src/train.py`](sr
 | **Repeated petitions could be in both training and test data** | Remove repeats first |
 | **Tuning used accuracy**, which favours large topics | Tune on macro F1 |
 
-**The scores above come from the original notebook.** I no longer have the full dataset, so I have not measured the corrected version on it. The new code is tested on small made-up examples.
+**The scores above come from the original notebook.** The full dataset is no longer available, so the corrected version has not been measured on it. The new code is tested on small made-up examples.
 
-## What I left out
+## What is not included
 
-The original project also tried to predict which petitions were "important". I removed it because the labels came from a keyword list and there were only 16 to 18 test petitions, too few to trust any score.
+The original project also tried to predict which petitions were "important". That part was removed because the labels came from a keyword list and there were only 16 to 18 test petitions, too few to trust any score.
 
 ## Run it yourself
 
