@@ -2,25 +2,17 @@
 
 [![Tests](https://github.com/ReshmaAnila/uk-petition-topic-classifier/actions/workflows/tests.yml/badge.svg)](https://github.com/ReshmaAnila/uk-petition-topic-classifier/actions/workflows/tests.yml)
 
-**Can a model read a public petition and send it to the right policy area?**
+This was coursework for my MSc in Data Science, and it was marked 90%. The model reads a UK petition and puts it into one of seven policy areas, using TF-IDF and logistic regression in scikit-learn.
 
-A text classification project that sorts UK petitions into seven topics, using **Python, scikit-learn, TF-IDF and logistic regression**.
+Someone in a council or government team has to read each petition before it goes to the right department. A suggested topic would give them a head start, though a person should still check it.
 
-*MSc Data Science coursework, marked 90%.*
+The topics are very uneven. The test set had 480 petitions about the environment and only 12 about London, which is why the results are shown for each topic.
 
-## Who could use it
+## How well it works
 
-Councils, charities and government teams receive a lot of public feedback, and someone has to read it before it reaches the right department. A model that suggests a topic lets staff confirm instead of starting from nothing.
-
-What made it difficult was the uneven data. The environment had 480 test petitions and London had 12, so a model could score well overall while failing the smallest group. That is why the results are shown for each topic, not just as one number.
-
-**Skills shown:** text analysis, TF-IDF, handling uneven classes, comparing models, reading results critically
-
-## Key findings
-
-1. **90% of unseen petitions were sorted correctly** (1,773 test petitions, macro F1 0.897). Always guessing the largest topic would get 27%.
-2. **The simplest model won.** Logistic regression beat a support vector machine and an SGD classifier.
-3. **Economy, labour and welfare was hardest**, with the lowest precision (0.83).
+1. 90% of unseen petitions were sorted correctly (1,773 test petitions, macro F1 0.897). Always guessing the largest topic would get 27%.
+2. The simplest model won. Logistic regression beat a support vector machine and an SGD classifier.
+3. Economy, labour and welfare was hardest, with the lowest precision (0.83).
 
 | Model | Accuracy | Macro F1 |
 |---|---:|---:|
@@ -48,7 +40,7 @@ A later review of the notebook found these problems. They are fixed in [`src/tra
 | **Repeated petitions could be in both training and test data** | Remove repeats first |
 | **Tuning used accuracy**, which favours large topics | Tune on macro F1 |
 
-**The scores above come from the original notebook.** The full dataset is no longer available, so the corrected version has not been measured on it. The new code is tested on small made-up examples.
+The scores above come from the original notebook. The full dataset is no longer available, so the corrected version has not been measured on it. The new code is tested on small made-up examples.
 
 ## What is not included
 
