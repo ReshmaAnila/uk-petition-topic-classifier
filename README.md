@@ -4,7 +4,17 @@
 
 **Can a model read a public petition and send it to the right policy area?**
 
-A text classification project that sorts UK petitions into seven topics, using **Python, scikit-learn, TF-IDF and logistic regression**. Reading and sorting petitions by hand is slow, so a model could suggest a topic for staff to confirm.
+A text classification project that sorts UK petitions into seven topics, using **Python, scikit-learn, TF-IDF and logistic regression**.
+
+*MSc Data Science coursework, marked 90%.*
+
+## Who could use it
+
+Councils, charities and government teams receive a lot of public feedback, and someone has to read it before it reaches the right department. A model that suggests a topic lets staff confirm instead of starting from nothing.
+
+What made it difficult was the uneven data. The environment had 480 test petitions and London had 12, so a model could score well overall while failing the smallest group. That is why the results are shown for each topic, not just as one number.
+
+**Skills shown:** text analysis, TF-IDF, handling uneven classes, comparing models, reading results critically
 
 ## Key findings
 
